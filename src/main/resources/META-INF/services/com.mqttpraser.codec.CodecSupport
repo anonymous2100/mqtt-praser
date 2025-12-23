@@ -1,0 +1,9 @@
+com.mqttpraser.codec.impl.Base64EncoderCodecSupport
+com.mqttpraser.codec.impl.Base64DecoderCodecSupport
+com.mqttpraser.codec.impl.XmlCodecSupport
+com.mqttpraser.codec.impl.ProtobufCodecSupport
+com.mqttpraser.codec.impl.MsgpackCodecSupport
+com.mqttpraser.codec.impl.AvroCodecSupport
+com.mqttpraser.codec.impl.HessianCodecSupport
+com.mqttpraser.codec.impl.Hessian2CodecSupport
+com.mqttpraser.codec.impl.KryoCodecSupport
